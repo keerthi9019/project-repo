@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.dist/
+data/
+*.pyc
+*.pkl
+*.joblib
+node_modules/
+frontend/dist/
+backend/__pycache__/
+docker-compose.override.yml

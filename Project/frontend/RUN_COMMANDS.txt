@@ -1,0 +1,101 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║              🚀 QUICK COMMANDS - RANSOMWARE DETECTION 🚀        ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────┐
+│ STEP 1: NAVIGATE TO FRONTEND                                     │
+└──────────────────────────────────────────────────────────────────┘
+
+cd Project\frontend
+
+
+┌──────────────────────────────────────────────────────────────────┐
+│ STEP 2: INSTALL DEPENDENCIES (First Time Only)                   │
+└──────────────────────────────────────────────────────────────────┘
+
+npm install
+
+
+┌──────────────────────────────────────────────────────────────────┐
+│ STEP 3: START DEVELOPMENT SERVER                                 │
+└──────────────────────────────────────────────────────────────────┘
+
+npm run dev
+
+Then open: http://localhost:5173
+
+
+┌──────────────────────────────────────────────────────────────────┐
+│ OPTIONAL: BUILD FOR PRODUCTION                                   │
+└──────────────────────────────────────────────────────────────────┘
+
+npm run build
+npm run preview
+
+
+┌──────────────────────────────────────────────────────────────────┐
+│ ALL-IN-ONE COMMAND (Copy & Paste)                                │
+└──────────────────────────────────────────────────────────────────┘
+
+cd Project\frontend && npm install && npm run dev
+
+
+┌──────────────────────────────────────────────────────────────────┐
+│ WHAT YOU'LL SEE:                                                 │
+└──────────────────────────────────────────────────────────────────┘
+
+✅ Dashboard      - Beautiful gradient cards with animations
+✅ Predict        - Modern tabs and gradient help sections
+✅ Intelligence   - Enhanced metrics with gradient header
+✅ Analysis       - Stunning gradient analysis cards
+✅ Mitigation     - Color-coded response procedures
+✅ Navbar         - Dark gradient with glowing effects
+
+
+┌──────────────────────────────────────────────────────────────────┐
+│ PAGES TO EXPLORE:                                                │
+└──────────────────────────────────────────────────────────────────┘
+
+http://localhost:5173/              → Dashboard
+http://localhost:5173/predict       → Threat Prediction
+http://localhost:5173/intelligence  → Intelligence Dashboard
+http://localhost:5173/analysis      → Advanced Analysis
+http://localhost:5173/mitigation    → Threat Mitigation
+
+
+┌──────────────────────────────────────────────────────────────────┐
+│ TROUBLESHOOTING:                                                 │
+└──────────────────────────────────────────────────────────────────┘
+
+Issue: "npm: command not found"
+Fix: Install Node.js from https://nodejs.org/
+
+Issue: "Port already in use"
+Fix: npm run dev -- --port 3000
+
+Issue: "Cannot find module"
+Fix: npm install
+
+Issue: Backend connection failed
+Fix: Start backend server on http://localhost:8000
+
+
+┌──────────────────────────────────────────────────────────────────┐
+│ DOCUMENTATION:                                                   │
+└──────────────────────────────────────────────────────────────────┘
+
+📖 START_HERE.txt       - Quick overview
+🚀 QUICK_START.md       - Step-by-step guide
+🎨 COMPLETE_UPDATE.md   - All changes summary
+🌈 VISUAL_SHOWCASE.md   - Visual design guide
+📋 COLOR_SCHEME.md      - Color specifications
+✅ DEPLOYMENT_READY.md  - Production deployment
+
+
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║  🎉 ALL PAGES REDESIGNED WITH BEAUTIFUL GRADIENTS & ANIMATIONS! ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝

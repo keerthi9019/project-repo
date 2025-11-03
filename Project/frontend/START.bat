@@ -1,0 +1,13 @@
+@echo off
+echo.
+echo ╔══════════════════════════════════════════════════════════════════╗
+echo ║                                                                  ║
+echo ║       🤖 AI-POWERED RANSOMWARE DETECTION STARTING... 🤖         ║
+echo ║                                                                  ║
+echo ╚══════════════════════════════════════════════════════════════════╝
+echo.
+echo 🚀 Starting AI-powered frontend...
+echo.
+cd /d "%~dp0"
+call npm run dev
+pause
